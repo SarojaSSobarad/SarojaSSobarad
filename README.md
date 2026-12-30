@@ -34,7 +34,7 @@ I'm an aspiring AI/ML Engineer who enjoys transforming ideas into practical appl
 
 ### 🤝 Let's Connect!
 - 📧 **Email:** sarojasobarad05@gmail.com
-- 💼 **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- 💼 **LinkedIn:** [Connect with me](www.linkedin.com/in/saroja-sobarad-3b4430292)
 - 💻 **GitHub:** [Explore my repositories](https://github.com/SarojaSSobarad)
 
 ---
@@ -42,4 +42,4 @@ I'm an aspiring AI/ML Engineer who enjoys transforming ideas into practical appl
 *"Turning curiosity into code and ideas into intelligent solutions."*
 
 😄 **Pronouns:** She/Her  
-🎨 **Beyond Coding:** Chess, Cycling, and Drawing.
+🎨 **Beyond Coding:** Chess, Cycling and Drawing.
