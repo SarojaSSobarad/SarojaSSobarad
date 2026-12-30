@@ -34,7 +34,7 @@ I'm an aspiring AI/ML Engineer who enjoys transforming ideas into practical appl
 
 ### 🤝 Let's Connect!
 - 📧 **Email:** sarojasobarad05@gmail.com
-- 💼 **LinkedIn:** [Connect with me](www.linkedin.com/in/saroja-sobarad-3b4430292)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/saroja-sobarad-3b4430292/)
 - 💻 **GitHub:** [Explore my repositories](https://github.com/SarojaSSobarad)
 
 ---
