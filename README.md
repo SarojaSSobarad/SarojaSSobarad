@@ -21,11 +21,18 @@ I'm an aspiring AI/ML Engineer who enjoys transforming ideas into practical appl
 - **Database:** MySQL, SQLite
 
 ### 💻 Featured Projects
-- ☕ **Coffee Bean Defect Classification and Quality Assessment** – Deep learning-based coffee bean defect identification and image-based quality grading.
-- 🤟 **Sign Language Recognition and Translation** – Recognizes Indian Sign Language alphabets and digits and converts recognized signs into text.
-- 🕳️ **Smart Pothole Detection System** – Detects potholes in road images and videos using deep learning and computer vision.
-- 📊 **Smart Student Dashboard** – A web-based platform for managing student activities, timetables, notes, and tasks.
 
+- ☕ **[Coffee Bean Defect Classification and Quality Assessment]** – Deep learning-based system for identifying coffee bean defects, assessing defect severity, and performing image-based quality grading.
+
+- 🤟 **[Sign Language Recognition and Translation]** – Computer vision-based application that recognizes Indian Sign Language alphabets and digits and converts recognized signs into text.
+
+- 🕳️ **[Smart Pothole Detection System]** – Deep learning-based application that detects potholes in road images and videos with confidence scores and timestamps.
+
+- 📊 **[Smart Student Dashboard]** – Web-based platform for managing student activities, timetables, notes, and tasks.
+
+- ⚙️ **Intelligent Dealer Parts Management System (VIKMO DealerDesk)** – Full-stack application featuring role-based access control, dealer-specific inventory management, stock reservations, GST calculations, AI-powered assistance, and machine learning-based demand forecasting.
+
+  
 ### 🏆 Achievements & Interests
 - ♟️ Chess player with 7+ years of experience.
 - 🥇 Secured 7th Rank at the State Level in Chess.
